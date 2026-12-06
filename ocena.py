@@ -6,10 +6,11 @@
 def ocena(tabela, uzyt):
     tabela_ocen = []
     for i in range(len(uzyt)):
-        if uzyt[i] == tabela[i]:
+        sprawdzana = int(uzyt[i])
+        if sprawdzana == tabela[i]:
             tabela_ocen.append("!")
             tabela[i] = "`"
-        elif uzyt[i] in tabela:
+        elif sprawdzana in tabela:
             tabela_ocen.append(".")
         else:
             tabela_ocen.append("#")
