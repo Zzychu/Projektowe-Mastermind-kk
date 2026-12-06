@@ -1,16 +1,11 @@
-import spr from ocena.py
-import szuk from szuk.py
+from ocena import ocena
+#from silnik import losowanie
+
 print("witamy w grze")
-while true:
-	gra=input("czy chesz zagrac"))
-	if gra=="nie":
-		break
-	while true:
-		T=[]
-		inp=input("podaj liczbe")	
-		for i in inp
-			i=int(i)
-			T.append(i)
-		T=szuk(T)
-		for i in T:
-			if # in i:
+#tabela_losowa = losowanie()
+tabela_losowa = [1,2,3,4]
+print("wylosowano tabele")
+while True:
+    liczby = input("zgadnij wpisujac 4 cyfry po przecinkach: ").strip().split(",")
+    print("wybrane liczby:", liczby)
+    porownanie = ocena(tabela_losowa, liczby)
