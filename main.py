@@ -9,6 +9,3 @@ while True:
     liczby = input("zgadnij wpisujac 4 cyfry po przecinkach: ").strip().split(",")
     print("wybrane liczby:", liczby)
     porownanie = ocena(tabela_losowa, liczby)
-
-    print(tabela_losowa)
-    print(porownanie)
