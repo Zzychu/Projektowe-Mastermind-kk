@@ -1,7 +1,8 @@
-import rnd
-szuk=[]
-for i in range(4):
-	szuk.append(rnd(0,9))
-with open("szuk.txt", "w", encoding="utf-8") as plik:
-    for i in szuk:
-    	plik.write(i /n)
+import random
+def losowanie():
+	szuk=[]
+	for i in range(4):
+		szuk.append(random.randint(0,9))
+	return szuk
+print(losowanie())
+
