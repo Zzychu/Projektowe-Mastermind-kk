@@ -1,13 +1,21 @@
-# tabela = [ 1, 2, 3, 4]
-# uzyt = [ 0, 1, 3, 4]
+#tabela = [ 1, 2, 3, 4]
+#uzyt = [ 0, 1, 3, 4]
+
+
 
 def ocena(tabela, uzyt):
+    tabela_temp = tabela
     tabela_ocen = []
     for i in range(len(uzyt)):
-        if uzyt[i] == tabela[i]:
+        sprawdzana = int(uzyt[i])
+        if sprawdzana == tabela_temp[i]:
             tabela_ocen.append("!")
-        elif uzyt[i] in tabela:
+            tabela[i] = "`"
+        elif sprawdzana in tabela_temp:
             tabela_ocen.append(".")
         else:
             tabela_ocen.append("#")
     return tabela_ocen
+
+
+#print(tabela, uzyt, ocena(tabela, uzyt))
