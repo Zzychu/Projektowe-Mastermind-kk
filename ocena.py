@@ -4,13 +4,13 @@
 
 
 def ocena(tabela, uzyt):
-    tabela_temp = tabela
+    tabela_temp = tabela.copy()
     tabela_ocen = []
     for i in range(len(uzyt)):
         sprawdzana = int(uzyt[i])
         if sprawdzana == tabela_temp[i]:
             tabela_ocen.append("!")
-            tabela[i] = "`"
+            tabela_temp[i] = "`"
         elif sprawdzana in tabela_temp:
             tabela_ocen.append(".")
         else:
